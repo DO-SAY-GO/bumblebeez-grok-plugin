@@ -26,7 +26,7 @@ The plugin stores no credentials. Grok Build runs the OAuth browser flow on firs
 
 Use `browser_inspect` to read the page and `browser_interact` for one explicit browser action. `browser_grip` remains available as a compatibility alias.
 
-Hosted browser time is billed per minute at the tier's hourly rate against one prepaid USD balance: Batch $0.07/hr, Instant $0.41/hr, Live $0.41/hr, Anywhere $1.29/hr.
+Hosted browser time is billed per minute at the tier's hourly rate against one prepaid USD balance: Batch $0.07/hr, Instant $0.41/hr, Live $0.41/hr, Anywhere $1.29/hr. [Billing and top-up](https://bumblebeez.ai/go/gh-bbz-grok-readme?to=billing).
 
 [Privacy](https://bumblebeez.ai/privacy) · [Terms](https://bumblebeez.ai/terms) · [Support](https://bumblebeez.ai/support) · sales@dosaygo.com
 
