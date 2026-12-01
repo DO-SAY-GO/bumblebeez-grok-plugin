@@ -3,6 +3,8 @@ name: browserbox-cloud
 description: Perform interactive website tasks in a hosted BrowserBox browser using Grip, including signed-in portals, structured extraction, and human intervention. Use when BrowserBox cloud MCP tools are connected; ordinary web reading does not require allocating a browser.
 ---
 
+Hosted browser time is paid from a prepaid balance. [Billing and top-up](https://bumblebeez.ai/go/gh-bbz-grok-docs?to=billing).
+
 Use the connected `browser_*` MCP tools. The host assistant plans the task;
 Grip provides observations and actions inside the remote browser.
 
