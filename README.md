@@ -4,6 +4,8 @@ Bumblebeez gives Grok Build a hosted browser session through an MCP server. Use 
 
 [![Bumblebeez MCP connector](https://glama.ai/mcp/connectors/ai.bumblebeez/browser/badges/score.svg)](https://glama.ai/mcp/connectors/ai.bumblebeez/browser)
 
+See [Bumblebeez examples](https://github.com/DO-SAY-GO/bumblebeez-examples) for connector setup, page reading, and a login handoff.
+
 ## What this plugin contains
 
 - `.mcp.json`: one remote MCP server, `https://agents.browserbox.io/oauth/mcp` (Streamable HTTP, OAuth).
